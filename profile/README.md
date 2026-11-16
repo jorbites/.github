@@ -38,7 +38,7 @@ The Jorbites platform is built as an open, scalable microservices ecosystem:
 | **[jorbites-notifier](https://github.com/jorbush/jorbites-notifier)** | Real-time push and email notification service with FIFO queue | Go |
 | **[tagatoni](https://github.com/jorbites/tagatoni)** | Autonomous background agent for recipe auditing, tagging, and SEO enrichment | Rust |
 | **[pantry_keeper](https://github.com/jorbites/pantry_keeper)** | Automated scheduled database backup and data integrity monitor | Python |
-| **[paltin-dash](https://github.com/jorbush/paltin-dash)** | Fun 3D endless runner video game starring Paltín the avocado mascot | React, Three.js / Canvas |
+| **[paltin-dash](https://github.com/jorbites/paltin-dash)** | Fun 3D endless runner video game starring Paltín the avocado mascot | React, Three.js / Canvas |
 | **[jorbites-scripts](https://github.com/jorbites/jorbites-scripts)** | CLI admin tool for database management, user badges, and maintenance | Go |
 | **[jorbites-instagram-giveaway](https://github.com/jorbites/jorbites_instagram_giveaway)** | Verification and winner selection engine for Instagram giveaway campaigns | Python |
 
